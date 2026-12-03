@@ -8,7 +8,8 @@ This is a repository for a simple webapp deployed through streamlit
 https://heartdiseaseclassifierbda700.streamlit.app/ 
 
 The app uses the UCI heart disease dataset:<br>
-https://archive.ics.uci.edu/dataset/45/heart+disease
+Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). Heart Disease [Dataset]. UCI Machine Learning Repository. 
+https://doi.org/10.24432/C52P4X.
 
 It's goal is to use the following datapoints to predict the odds someone has heart disease through Logistic regression on the following target variables:
 
