@@ -1,12 +1,13 @@
 # HeartDiseaseClassifier_BDA700
 
-This is a repository for a simple webapp deployed through streamlit.
+This is a repository for a simple webapp deployed through streamlit
+
 
 ### Access deployed online classsification app:
 
+https://heartdiseaseclassifierbda700.streamlit.app/ 
 
-
-The app uses the UCI heart disease dataset:
+The app uses the UCI heart disease dataset:<br>
 https://archive.ics.uci.edu/dataset/45/heart+disease
 
 It's goal is to use the following datapoints to predict the odds someone has heart disease through Logistic regression on the following target variables:

@@ -1,4 +1,5 @@
 streamlit
-scikit-learn
+scikit-learn==1.6.1 #needs version number or fails on https://heartdiseaseclassifierbda700.streamlit.app/
 pandas
+numpy
 joblib
